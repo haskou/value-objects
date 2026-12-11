@@ -73,14 +73,14 @@
     "@arethetypeswrong/core": "^0.18.5",
     "@haskou/eslint-config": "^0.2.2",
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "eslint": "^10.16.0",
     "jest": "^30.5.2",
     "jest-extended": "^7.0.0",
     "prettier": "^3.10.2",
     "publint": "^0.3.25",
     "ts-jest": "^29.4.15",
-    "tsdown": "^0.23.9",
+    "tsdown": "^0.23.10",
     "typescript": "^6.0.3",
     "vitepress": "^1.6.4"
   }
